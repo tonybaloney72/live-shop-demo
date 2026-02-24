@@ -36,6 +36,16 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local build guide (do not commit)
+BUILD_GUIDE.md
+
+# supabase (migrations, functions, config — keep locally, do not commit)
+/supabase
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
+
+*.mdc
